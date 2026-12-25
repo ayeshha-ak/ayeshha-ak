@@ -13,6 +13,7 @@ I like building complete web apps, from the database to the screen, and fixing r
 
 | Project | What it does | Built with |
 | --- | --- | --- |
+| [**FitSphere**](https://github.com/ayeshha-ak/fitsphere-gym-management-saas) | Gym management SaaS: memberships and renewals, QR check-in kiosk, trainers and workout plans, payments with PDF invoices, member progress and reports, for owners, trainers and members. | FastAPI · PostgreSQL · Next.js · Supabase Auth · Playwright |
 | [**PharmaStock**](https://github.com/ayeshha-ak/pharmastock) | Pharmacy counter and stock: sells the batch that expires first, works offline, tracks return deadlines, bonus costing, short book, controlled register and the nightly cash count. | FastAPI · PostgreSQL · Next.js · Playwright · Docker |
 | [**CaterPro**](https://github.com/ayeshha-ak/caterpro) | SaaS for wedding and event caterers: online inquiries, versioned quotes the client accepts online, payment plans and receipts, recipe costing, kitchen production sheets and profit reports. | FastAPI · PostgreSQL · Next.js · Playwright · Docker |
 | [**ClinicDesk**](https://github.com/ayeshha-ak/clinicdesk) | Clinic management: online booking, live token queue, patient records, PDF prescriptions and billing. | FastAPI · PostgreSQL · Next.js · Playwright · Docker |
