@@ -1,11 +1,44 @@
-## Hi, I'm Ayesha Kanwal 👋
+<h1 align="center">Hi, I'm Ayesha Kanwal 👋</h1>
 
-Software Engineering student (BS, 7th semester) at Riphah International University, Pakistan.
-I like building complete web apps, from the database to the screen, and fixing real bugs in open-source projects.
+<h3 align="center">Full-Stack Developer · Website Developer</h3>
 
-**Interests:** Python · FastAPI · Next.js and TypeScript · frontend development · AI/ML and RAG · open source
+<p align="center">
+I build complete web applications, from the database and API to a fast, responsive interface,<br>
+and I fix real bugs in open-source projects.
+</p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ayesha%20Kanwal-0a66c2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ayesha-kanwal-302a70373)
+<p align="center">
+  <a href="https://www.linkedin.com/in/ayesha-kanwal-302a70373"><img src="https://img.shields.io/badge/LinkedIn-Ayesha%20Kanwal-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://github.com/ayeshha-ak"><img src="https://img.shields.io/badge/GitHub-ayeshha--ak-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+  <img src="https://komarev.com/ghpvc/?username=ayeshha-ak&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="Profile views">
+</p>
+
+---
+
+### 👩‍💻 About me
+
+- 🌐 I build **full-stack web apps and business websites**: SaaS dashboards, booking and catalog sites, admin panels and REST APIs.
+- ⚙️ I work across the stack: **Python / FastAPI** on the backend, **React / Next.js / TypeScript** on the frontend, **PostgreSQL** for data.
+- ✅ Every project ships with automated tests, CI on GitHub Actions and Docker.
+- 🤝 I contribute fixes to open-source projects; 9 pull requests merged so far.
+- 🎓 BS Software Engineering, Riphah International University, Pakistan.
+- 💬 Ask me about full-stack development, REST APIs, Next.js, FastAPI and testing.
+
+---
+
+### 🛠️ Languages and tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,ts,js,html,css,react,nextjs,tailwind,fastapi,postgres,sqlite,supabase,docker,githubactions,git,github,vscode,sklearn&perline=9" alt="Languages and tools">
+</p>
+
+| Area | Tools |
+| --- | --- |
+| **Frontend** | React · Next.js · TypeScript · JavaScript · Tailwind CSS · Framer Motion · GSAP · Recharts |
+| **Backend** | Python · FastAPI · REST APIs · SQLAlchemy · Pydantic · Alembic |
+| **Database and auth** | PostgreSQL · SQLite · Supabase (Postgres, Auth, Storage) |
+| **Testing and DevOps** | Pytest · Playwright · Docker · GitHub Actions · Git |
+| **Machine learning** | scikit-learn |
 
 ---
 
@@ -43,18 +76,10 @@ assistant, as each README explains.
 
 ---
 
-### 🛠️ Tools I use
+---
 
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?logo=tailwindcss&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?logo=playwright&logoColor=white)
+### 🎯 What I can build for you
+
+Business websites with a product catalog and inquiry form · booking and appointment systems · admin dashboards · SaaS apps with logins and roles · REST APIs
 
 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/ayesha-kanwal-302a70373).
