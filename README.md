@@ -13,6 +13,7 @@ I like building complete web apps, from the database to the screen, and fixing r
 
 | Project | What it does | Built with |
 | --- | --- | --- |
+| [**PharmaStock**](https://github.com/ayeshha-ak/pharmastock) | Pharmacy counter and stock: sells the batch that expires first, works offline, tracks return deadlines, bonus costing, short book, controlled register and the nightly cash count. | FastAPI · PostgreSQL · Next.js · Playwright · Docker |
 | [**CaterPro**](https://github.com/ayeshha-ak/caterpro) | SaaS for wedding and event caterers: online inquiries, versioned quotes the client accepts online, payment plans and receipts, recipe costing, kitchen production sheets and profit reports. | FastAPI · PostgreSQL · Next.js · Playwright · Docker |
 | [**ClinicDesk**](https://github.com/ayeshha-ak/clinicdesk) | Clinic management: online booking, live token queue, patient records, PDF prescriptions and billing. | FastAPI · PostgreSQL · Next.js · Playwright · Docker |
 | [**Remote Job Matcher**](https://github.com/ayeshha-ak/remote-job-matcher) | Ranks remote job posts against your CV and explains every score. | Python · scikit-learn · FastAPI · HTML/CSS/JS |
